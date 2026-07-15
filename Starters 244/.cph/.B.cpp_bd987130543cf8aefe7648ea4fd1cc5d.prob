@@ -1,0 +1,1 @@
+{"name":"Local: B","url":"d:\\CC_CONTEST\\Starters 244\\B.cpp","tests":[{"id":1782311237011,"input":"3\n2\n2 3\n4\n4 8 9 23\n2\n42 42","output":"2\n8\n0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CC_CONTEST\\Starters 244\\B.cpp","group":"local","local":true}
